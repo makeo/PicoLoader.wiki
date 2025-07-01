@@ -1,4 +1,4 @@
-Welcome to the PicoLoader Wiki
+Welcome to the PicoLoader Wiki. The place where you get information about installation and tips and tricks for easy ...
 
 ## Content
 
