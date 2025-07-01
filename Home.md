@@ -7,11 +7,19 @@ Welcome to the PicoLoader Wiki
 
 ## 1. Installation
  - [Opening the case]
+
+![case-gbc](https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84)
+
  - [Placing rp2040 on the mounting plate]
 
 ## 2. Installation Flex Cable
+ - [Preparation steps]
  - [Folding the flexcable]
  - [Soldering rp2040 on the flexcable]
+> [!TIP]
+> For a good ...
+
+
  - [Placing rp2040 on the mounting plate]
 
 > [!NOTE]
