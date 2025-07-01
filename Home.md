@@ -3,7 +3,7 @@ Welcome to the PicoLoader Wiki
 ## Content
 
 1. [Installation](#1-installation)
-2. [Installation Flex Cable](#2-installation-flexcable)
+2. [Installation Flex Cable](#2-installation-flex-cable)
 
 ## 1. Installation
  - [Opening the case]
