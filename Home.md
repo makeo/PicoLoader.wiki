@@ -14,8 +14,13 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
  - [Placing rp2040 on the mounting plate]
 
 ## 2. Installation Flex Cable
+
+
  - [Preparation steps]
  - [Folding the flexcable]
+
+<img src="https://github.com/user-attachments/assets/d182ddad-5860-4dc6-a8cb-8be5127e802e" alt="photo_2025-07-02_09-42-50" width="250">
+
  - [Soldering rp2040 on the flexcable]
 
 > [!NOTE]
