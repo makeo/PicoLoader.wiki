@@ -16,12 +16,18 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
  - [Preparation steps]
  - [Folding the flexcable]
  - [Soldering rp2040 on the flexcable]
-> [!TIP]
-> For a good ...
-
-
- - [Placing rp2040 on the mounting plate]
 
 > [!NOTE]
-> Be very careful in folding the cable.
+> Useful information that users should know, even when skimming content.
 
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
