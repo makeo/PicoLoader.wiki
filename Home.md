@@ -27,6 +27,13 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 </table>
 
  - [Soldering rp2040 on the flexcable]
+<table>
+<tr>
+<td><img src="https://github.com/user-attachments/assets/d788d420-9c66-45dc-909b-9d1aeb701c35" alt="photo_2025-07-02_09-42-50" width="250">
+<td><img src="https://github.com/user-attachments/assets/d788d420-9c66-45dc-909b-9d1aeb701c35" alt="photo_2025-07-02_09-42-50" width="250">
+</tr>
+</table>
+
 
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
