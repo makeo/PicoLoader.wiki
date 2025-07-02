@@ -2,4 +2,4 @@ This is*  a second page...
 
 
 
-[← Previous Page](wiki/home) | ~~Next Page →~~
+[← Back to Home ](Home) | ~~Next Page →~~
