@@ -54,5 +54,5 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
 
-[← ~~ Previous Page →~~ | [Next Page →](Prepare-rp2040-swiss)
+[Next Page →](Prepare-rp2040-swiss)
 
