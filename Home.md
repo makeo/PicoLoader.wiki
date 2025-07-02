@@ -35,6 +35,9 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 </tr>
 </table>
 
+ - [Mounting rp2040 on the Gamecube]
+
+<img src="https://github.com/user-attachments/assets/d91df0ac-0597-4277-a3c5-3a423c9dc7d1" alt="pico-gbc-mount" width="250">
 
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
