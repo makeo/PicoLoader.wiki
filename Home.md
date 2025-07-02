@@ -8,7 +8,8 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 ## 1. Installation
  - [Opening the case]
 
-![case-gbc](https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84)
+<img src="https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84" alt="case-gbc" width="250">
+
 
  - [Placing rp2040 on the mounting plate]
 
