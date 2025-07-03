@@ -14,17 +14,17 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 # Step 3 [Folding the cable]
 
-# Step 4 [Screwing the rp2040 on the holder]
-# Step 5 [Soldering the rp2040 on the flex cable]
-# Step 6 [Mounting the rp2040 on the case]
-
-
 <table>
 <tr>
 <td><img src="https://github.com/user-attachments/assets/d182ddad-5860-4dc6-a8cb-8be5127e802e" alt="photo_2025-07-02_09-42-50" width="250">
 <td>
 </tr>
 </table>
+
+# Step 4 [Screwing the rp2040 on the holder]
+# Step 5 [Soldering the rp2040 on the flex cable]
+# Step 6 [Mounting the rp2040 on the case]
+
 
  - [Soldering rp2040 on the flexcable]
 
