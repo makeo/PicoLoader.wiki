@@ -17,7 +17,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 <table>
 <tr>
 <td><img src="https://github.com/user-attachments/assets/d182ddad-5860-4dc6-a8cb-8be5127e802e" alt="photo_2025-07-02_09-42-50" width="250">
-<td>
+<td><img src="https://github.com/user-attachments/assets/d788d420-9c66-45dc-909b-9d1aeb701c35" alt="photo_2025-07-02_09-42-50" width="250">
 </tr>
 </table>
 
@@ -31,7 +31,6 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 <table>
 <tr>
 <td><img src="https://github.com/user-attachments/assets/a08fbb79-e7f4-4412-9604-e9929a860570" alt="photo_2025-07-02_09-48-51" width="250">
-<td><img src="https://github.com/user-attachments/assets/d788d420-9c66-45dc-909b-9d1aeb701c35" alt="photo_2025-07-02_09-42-50" width="250">
 </tr>
 </table>
 
