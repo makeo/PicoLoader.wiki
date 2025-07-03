@@ -38,6 +38,9 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 # Step 5 [Soldering the rp2040 on the flex cable]
 
+> [!IMPORTANT]
+> Align the RP2040 exactly on the solder cable.
+
 <img src="https://github.com/user-attachments/assets/316bf85f-1623-4501-a31d-44902d130576" alt="soldering_rp2040" width="250">
 
 # Step 6 [Mounting the rp2040 on the case]
