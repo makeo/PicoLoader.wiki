@@ -2,11 +2,6 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 # Content
 
-[Installation](#1-installation)
-2. [Installation Flex Cable](#2-installation-flex-cable)
-
-1. Installation
-
 # Things Reguired
   - Phillips screwdriver
   - rp2040
@@ -18,15 +13,6 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 # Step 4 [Folding the cable]
 
 <img src="https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84" alt="case-gbc" width="250">
-
-
- - [Placing rp2040 on the mounting plate]
-
-## 2. Installation Flex Cable
-
-
- - [Preparation steps]
- - [Folding the flexcable]
 
 <table>
 <tr>
