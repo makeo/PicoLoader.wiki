@@ -1,0 +1,1 @@
+ python uf2conv.py -f 0xe48bff56 -b 0x10031000 -o .\gekkoboot.uf2 .\gekkoboot.iso
