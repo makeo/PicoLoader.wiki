@@ -1,6 +1,6 @@
 Welcome to the PicoLoader Wiki. The place where you get information about installation and tips and tricks for easy ...
 
-## Content
+# Content
 
 [Installation](#1-installation)
 2. [Installation Flex Cable](#2-installation-flex-cable)
