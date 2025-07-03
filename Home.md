@@ -22,21 +22,11 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 </table>
 
 # Step 4 [Screwing the rp2040 on the holder]
-# Step 5 [Soldering the rp2040 on the flex cable]
-# Step 6 [Mounting the rp2040 on the case]
-
-
- - [Soldering rp2040 on the flexcable]
-
-<table>
-<tr>
-<td><img src="https://github.com/user-attachments/assets/a08fbb79-e7f4-4412-9604-e9929a860570" alt="photo_2025-07-02_09-48-51" width="250">
-</tr>
-</table>
-
- - [Mounting rp2040 on the Gamecube]
 
 <img src="https://github.com/user-attachments/assets/d91df0ac-0597-4277-a3c5-3a423c9dc7d1" alt="pico-gbc-mount" width="250">
+
+# Step 5 [Soldering the rp2040 on the flex cable]
+# Step 6 [Mounting the rp2040 on the case]
 
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
