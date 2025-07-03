@@ -8,13 +8,16 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
   - Soldering Iron, if not presoldered
 
 # Step 1 [Opening the case]
+<img src="https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84" alt="case-gbc" width="250">
+
 # Step 2 [Removing the disc drive]
+
 # Step 3 [Folding the cable]
+
 # Step 4 [Screwing the rp2040 on the holder]
 # Step 5 [Soldering the rp2040 on the flex cable]
 # Step 6 [Mounting the rp2040 on the case]
 
-<img src="https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84" alt="case-gbc" width="250">
 
 <table>
 <tr>
