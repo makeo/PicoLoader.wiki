@@ -6,6 +6,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
   - Phillips screwdriver
   - rp2040
   - Soldering Iron, if not presoldered
+  - Picoloader Flex Rev1.1
 
 # Step 1 [Opening the case]
 <img src="https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84" alt="case-gbc" width="250">
@@ -16,6 +17,8 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 > [!CAUTION]
 > The cable must not be bent sharply. Gentle bending into the shape as illustrated.
+![picoloader_flex](https://github.com/user-attachments/assets/8df9f042-1fd6-4736-ab77-7b211b977c07)
+
 
 <table>
 <tr>
