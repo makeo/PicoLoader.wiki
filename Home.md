@@ -29,10 +29,18 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 > [!TIP]
 > Soldering the RP2040 to the flex cable is easier if you first screw the RP2040 with the mount to the flex cable.
 
-<img src="https://github.com/user-attachments/assets/d91df0ac-0597-4277-a3c5-3a423c9dc7d1" alt="pico-gbc-mount" width="250">
-<img src="https://github.com/user-attachments/assets/1321eb21-82bb-40cb-a553-153ec9a902d3" alt="pic-soldering" width="250">
+<table>
+<tr>
+<td><img src="https://github.com/user-attachments/assets/d91df0ac-0597-4277-a3c5-3a423c9dc7d1" alt="pico-gbc-mount" width="250">
+<td><img src="https://github.com/user-attachments/assets/1321eb21-82bb-40cb-a553-153ec9a902d3" alt="pic-soldering" width="250">
+</tr>
+</table>
 
 # Step 5 [Soldering the rp2040 on the flex cable]
+![soldering_rp2040](https://github.com/user-attachments/assets/316bf85f-1623-4501-a31d-44902d130576)
+
+<img src="https://github.com/user-attachments/assets/316bf85f-1623-4501-a31d-44902d130576" alt="soldering_rp2040" width="250">
+
 # Step 6 [Mounting the rp2040 on the case]
 
 > [!NOTE]
