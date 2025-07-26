@@ -6,6 +6,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
   - Phillips screwdriver
   - Gamebit screwdriver
   - RP2040
+  - 1N5819 Schottky Diode
   - Soldering Iron, if not pre-soldered
   - Picoloader Flex Rev1.4
   - 3D Printed Mount
