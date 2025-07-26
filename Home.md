@@ -10,6 +10,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
   - Soldering Iron, if not pre-soldered
   - Picoloader Flex Rev1.4
   - 3D Printed Mount
+  - 2x M2x5mm screws
   - Kapton/Scotch Tape (optional)
 
 # Step 1 [Opening the case]
