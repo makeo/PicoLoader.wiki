@@ -21,7 +21,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 > [!CAUTION]
 > The cable must not be bent sharply. Gentle bending into the shape as illustrated.
 >Bending sharply can break the traces on the flex cable, take care to make gentle guided bends, the gentle force of the drive inserting will shape the flex.
-![picoloader_flex](https://github.com/user-attachments/assets/f8b8d4e6-7ceb-45b1-82e3-4a83886655fc)
+![picoloader_flex](https://github.com/user-attachments/assets/bb936b5e-75fb-477a-be2d-4b387332c8ea)
 
 
 <table>
