@@ -2,11 +2,14 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 # Content
 
-# Things Reguired
+# Things Required
   - Phillips screwdriver
-  - rp2040
-  - Soldering Iron, if not presoldered
-  - Picoloader Flex Rev1.1
+  - Gamebit screwdriver
+  - RP2040
+  - Soldering Iron, if not pre-soldered
+  - Picoloader Flex Rev1.4
+  - 3D Printed Mount
+  - Kapton/Scotch Tape (optional)
 
 # Step 1 [Opening the case]
 <img src="https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84" alt="case-gbc" width="250">
@@ -17,6 +20,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 > [!CAUTION]
 > The cable must not be bent sharply. Gentle bending into the shape as illustrated.
+>Bending sharply can break the traces on the flex cable, take care to make gentle guided bends, the gentle force of the drive inserting will shape the flex.
 ![picoloader_flex](https://github.com/user-attachments/assets/8df9f042-1fd6-4736-ab77-7b211b977c07)
 
 
@@ -39,14 +43,14 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 </tr>
 </table>
 
-# Step 5 [Soldering the rp2040 on the flex cable]
+# Step 5 [Soldering the RP2040 on the flex cable]
 
 > [!IMPORTANT]
 > Align the RP2040 exactly on the flex cable so that the solder pads lie precisely on top of each other.
 
 <img src="https://github.com/user-attachments/assets/316bf85f-1623-4501-a31d-44902d130576" alt="soldering_rp2040" width="250">
 
-# Step 6 [Mounting the rp2040 on the case]
+# Step 6 [Mounting the RP2040 on the case]
 
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
