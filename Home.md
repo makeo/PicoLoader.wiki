@@ -30,6 +30,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/3298e82f-3737-4c89-a40a-4fa741c6ccba)
 
 <p><b>Remove the drive drive assembly.</b></p>
+
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/d8bd8171-b83c-445b-b128-77fdb5dac9fd)
 
 # Step 3: Gently fold the cable
@@ -41,6 +42,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/9a876c8f-1fa5-4526-8391-9476679bb235)
 
 <p><b>Fold the cable to get the following result.</b></p>
+
 > [!IMPORTANT]
 > Ensure the cable is not upside down
 
