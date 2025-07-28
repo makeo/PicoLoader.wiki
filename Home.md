@@ -16,10 +16,11 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
   - Kapton/Scotch Tape (optional)
 
 # Step 1: Open up the GameCube
-#### Remove the 4 Gamebit screws (Sometimes these are #2 Phillips instead).
+<p><b>Remove the 4 Gamebit screws (Sometimes these are #2 Phillips instead).</b></p>
+
 ![Open the GameCube](https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84)
 
-#### Flip the Gamecube upright and remove the top part of the shell.
+<b><p>Flip the Gamecube upright and remove the top part of the shell.</b></p>
 ![Remove the shell](https://github.com/user-attachments/assets/1e3493c6-82ad-4292-8b2a-2ee30b561ed9)
 
 
