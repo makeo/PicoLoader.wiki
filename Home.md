@@ -2,15 +2,18 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 # Content
 
-# Things Required
-  - Phillips screwdriver
-  - Gamebit screwdriver
-  - RP2040
+# Required Parts
+  - Raspberry Pi Pico
+  - PicoLoader Flex
   - 1N5819 Schottky Diode
-  - Soldering Iron, if not pre-soldered
-  - Picoloader Flex Rev1.4
   - 3D Printed Mount
   - 2x M2x5mm screws
+
+# Tools
+  - Gamebit screwdriver
+  - #2 Phillips screwdriver
+  - #0 or #1 Phillips screwdriver
+  - Soldering Iron
   - Kapton/Scotch Tape (optional)
 
 # Step 1 [Opening the case]
