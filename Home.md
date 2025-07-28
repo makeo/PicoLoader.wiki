@@ -40,8 +40,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 #### Form the cable to get the following result
 > [!IMPORTANT]
 > Ensure the cable is not upside down
-
-
+![Remove the disc drive screws](https://github.com/user-attachments/assets/eb90f9b8-3c99-4c17-9a9b-a988210460cf)
 
 > [!CAUTION]
 > The cable must not be bent sharply. Gently bend into the shape as illustrated.
@@ -49,17 +48,33 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 ![picoloader_flex](https://github.com/user-attachments/assets/bb936b5e-75fb-477a-be2d-4b387332c8ea)
 
 
-<table>
-<tr>
-<td><img src="https://github.com/user-attachments/assets/d182ddad-5860-4dc6-a8cb-8be5127e802e" alt="photo_2025-07-02_09-42-50" width="250">
-<td><img src="https://github.com/user-attachments/assets/1f62eb8b-7bd0-423a-ab79-37cd05f9c51c" alt="gc_folded_cable" width="250">
-</tr>
-</table>
+# Step 4: Installing the cable
+#### Gently place the cable in the drive connector on the GameCube motherboard
+<image here pls>
 
-# Step 4 [Screwing the RP2040 to the mount]
+#### Fold both sides of the the cable down
+<another image...>
 
+# Step 5: Reinstalling the drive
+#### Slightly bend the RF shield if it there is not enough room to pass the cable through
+<image of rf shield corner>
+
+#### Gently lower the drive onto the GameCube and pass the cable through the gap in the RF shielding. Ensure that the cable is behind the plastic post.
 > [!TIP]
-> Soldering the RP2040 to the flex cable is easier if you first screw the RP2040 with the mount to the flex cable.
+> You can add some kapton/scotch tape around the flex where it passes through the RF shielding. This prevents sharp edges damaging the cable.
+<image of drive assembly on GC>
+ 
+#### Push the drive downward until it is fully seated
+> [!CAUTION]
+> Ensure that no part to the cable is pinched and stop immediatly if too much force is required.
+
+
+
+
+
+
+
+# Old Stuff
 
 <table>
 <tr>
