@@ -2,15 +2,13 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 # Content
 
-# Required Parts
+# Step 0: Gather all the parts
 ![PicoLoaderParts](https://github.com/user-attachments/assets/f072f2a3-8d18-488b-b94c-b92545ee9bac)
   - Raspberry Pi Pico
   - PicoLoader Flex
   - 1N5819 Schottky Diode
   - 3D Printed Mount
   - 2x M2x5mm screws
-
-# Tools
   - Gamebit screwdriver
   - #2 Phillips screwdriver
   - #0 or #1 Phillips screwdriver
