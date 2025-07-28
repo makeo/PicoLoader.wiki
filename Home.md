@@ -3,6 +3,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 # Content
 
 # Required Parts
+![PicoLoaderParts](https://github.com/user-attachments/assets/f072f2a3-8d18-488b-b94c-b92545ee9bac)
   - Raspberry Pi Pico
   - PicoLoader Flex
   - 1N5819 Schottky Diode
