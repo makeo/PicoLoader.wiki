@@ -40,6 +40,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 #### Form the cable to get the following result
 > [!IMPORTANT]
 > Ensure the cable is not upside down
+
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/eb90f9b8-3c99-4c17-9a9b-a988210460cf)
 
 
