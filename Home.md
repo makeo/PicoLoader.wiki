@@ -27,12 +27,20 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 #### Use a #2 Phillips Screwdriver to remove the 10 screws holding the disk drive assembly
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/3298e82f-3737-4c89-a40a-4fa741c6ccba)
 
-#### Remove the drive
+#### Remove the drive drive assembly
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/d8bd8171-b83c-445b-b128-77fdb5dac9fd)
 
-# Step 3: Shaping the cable
+# Step 3: Forming the cable
 > [!CAUTION]
-> Do not crease or sharply bent the cable. This will destroy the cable.
+> Do sharply fold or even crease the cable. Only add curves to the cable or the cable will be destoyed.
+
+#### Curves need to be added along these edges
+![Remove the disc drive screws](https://github.com/user-attachments/assets/9a876c8f-1fa5-4526-8391-9476679bb235)
+
+#### Form the cable to get the following result
+> [!IMPORTANT]
+> Ensure the cable is not upside down
+
 
 
 > [!CAUTION]
