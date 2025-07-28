@@ -25,20 +25,22 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 
 # Step 2: Remove the disc drive
-#### Use a #2 Phillips Screwdriver to remove the 10 screws holding the disk drive assembly.
+<b><p>Use a #2 Phillips Screwdriver to remove the 10 screws holding the disk drive assembly.</b></p>
+
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/3298e82f-3737-4c89-a40a-4fa741c6ccba)
 
-#### Remove the drive drive assembly.
+<b><p>Remove the drive drive assembly.</b></p>
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/d8bd8171-b83c-445b-b128-77fdb5dac9fd)
 
 # Step 3: Gently fold the cable
 > [!CAUTION]
 > Do not sharply fold or even crease the cable. Only add curves to the cable or the cable will be destoyed.
 
-#### Cable needs to be folded along these edges.
+<b><p>Cable needs to be folded along these edges.</b></p>
+
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/9a876c8f-1fa5-4526-8391-9476679bb235)
 
-#### Fold the cable to get the following result.
+<b><p>Fold the cable to get the following result.</b></p>
 > [!IMPORTANT]
 > Ensure the cable is not upside down
 
@@ -46,22 +48,24 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 
 # Step 4: Installing the cable
-#### Gently place the cable in the drive connector on the GameCube motherboard.
+<b><p>Gently place the cable in the drive connector on the GameCube motherboard.</b></p>
 <image here pls>
 
-#### Fold both sides of the the cable down.
+<b><p>Fold both sides of the the cable down.</b></p>
 <another image...>
 
 # Step 5: Reinstalling the drive
-#### Slightly bend the RF shield if it there is not enough room to pass the cable through.
+<b><p>Slightly bend the RF shield if it there is not enough room to pass the cable through.</b></p>
 <image of rf shield corner>
 
-#### Gently lower the drive onto the GameCube and pass the cable through the gap in the RF shielding. Ensure that the cable is behind the plastic post.
+<b><p>Gently lower the drive onto the GameCube and pass the cable through the gap in the RF shielding. Ensure that the cable is behind the plastic post.</b></p>
+
 > [!TIP]
 > You can add some kapton/scotch tape around the flex where it passes through the RF shielding. This prevents sharp edges damaging the cable.
 <image of drive assembly on GC>
  
-#### Push the drive downward until it is fully seated
+<b><p>Push the drive downward until it is fully seated.</b></p>
+
 > [!CAUTION]
 > Ensure that no part to the cable is pinched and stop immediatly if too much force is required.
 
