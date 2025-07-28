@@ -42,11 +42,6 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 > Ensure the cable is not upside down
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/eb90f9b8-3c99-4c17-9a9b-a988210460cf)
 
-> [!CAUTION]
-> The cable must not be bent sharply. Gently bend into the shape as illustrated.
->Bending sharply can break the traces on the flex cable, take care to make gentle guided bends, afterwards the gentle force of the drive being inserted will help guide the flex and settle it into the connector properly.
-![picoloader_flex](https://github.com/user-attachments/assets/bb936b5e-75fb-477a-be2d-4b387332c8ea)
-
 
 # Step 4: Installing the cable
 #### Gently place the cable in the drive connector on the GameCube motherboard
