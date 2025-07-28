@@ -3,7 +3,7 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 # Content
 
 # Step 0: Gather all the parts
-![PicoLoaderParts](https://github.com/user-attachments/assets/f072f2a3-8d18-488b-b94c-b92545ee9bac)
+![PicoLoader parts](https://github.com/user-attachments/assets/f072f2a3-8d18-488b-b94c-b92545ee9bac)
   - Raspberry Pi Pico
   - PicoLoader Flex
   - 1N5819 Schottky Diode
@@ -15,8 +15,10 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
   - Soldering Iron
   - Kapton/Scotch Tape (optional)
 
-# Step 1 [Opening the case]
-<img src="https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84" alt="case-gbc" width="250">
+# Step 1: Open up the GameCube
+Remove the 4 Gamebit screws (Sometimes these are #2 Phillips instead).
+![Open the GameCube](https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84)
+Flip the Gamecube upright and remove the top part of the shell.
 
 # Step 2 [Removing the disc drive]
 
