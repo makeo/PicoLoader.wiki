@@ -18,14 +18,22 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 # Step 1: Open up the GameCube
 #### Remove the 4 Gamebit screws (Sometimes these are #2 Phillips instead).
 ![Open the GameCube](https://github.com/user-attachments/assets/0f516479-60e6-402e-a13c-e8d755c9ee84)
-<br>
-Flip the Gamecube upright and remove the top part of the shell.
-<br>
+
+#### Flip the Gamecube upright and remove the top part of the shell.
 ![Remove the shell](https://github.com/user-attachments/assets/1e3493c6-82ad-4292-8b2a-2ee30b561ed9)
 
-# Step 2 [Removing the disc drive]
 
-# Step 3 [Folding the cable]
+# Step 2: Remove the disc drive
+#### Use a #2 Phillips Screwdriver to remove the 10 screws holding the disk drive assembly
+![Remove the disc drive screws](https://github.com/user-attachments/assets/3298e82f-3737-4c89-a40a-4fa741c6ccba)
+
+#### Remove the drive
+![Remove the disc drive screws](https://github.com/user-attachments/assets/d8bd8171-b83c-445b-b128-77fdb5dac9fd)
+
+# Step 3: Shaping the cable
+> [!CAUTION]
+> Do not crease or sharply bent the cable. This will destroy the cable.
+
 
 > [!CAUTION]
 > The cable must not be bent sharply. Gently bend into the shape as illustrated.
