@@ -15,5 +15,5 @@ We recommend using [swiss](https://github.com/emukidid/swiss-gc/releases).\
 Then got to [this](https://makeo.github.io/PicoLoader/converter/) website and convert the .dol or .iso file to uf2.
 > [!IMPORTANT]
 > Ensure that the hombrew software fits in the pico flash.
-> For most picos this means a payload size of maximal ~2MB.\
+> For most picos this means a payload size of less than 2MB.\
 > There are picos with up to 16MB flash if you need to use a bigger payload.
