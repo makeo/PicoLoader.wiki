@@ -119,4 +119,5 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 <image here>
 
 Congratulations! You are now ready to install the firmware, upload the payload and test your installation!
+
 [Next Step: Installing the firmware](Prepare-rp2040-swiss)
