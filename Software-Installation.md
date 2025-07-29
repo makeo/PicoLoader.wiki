@@ -44,4 +44,4 @@ If the payload was detected the LED of the pico should be on without blinking.
 Disconnect the pico from the PC and turn on the GameCube.\
 If everything works the payload should be executed on boot.
 
-If you have any issue you can ask for help on our discord server.
+If you have any issue you can ask for help on our [discord server](https://discord.gg/YtA9aU3BKZ).
