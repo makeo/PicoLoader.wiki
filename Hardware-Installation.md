@@ -1,9 +1,9 @@
 # Step 0: Gather all the parts
 ![PicoLoader parts](https://github.com/user-attachments/assets/f072f2a3-8d18-488b-b94c-b92545ee9bac)
   - Raspberry Pi Pico
-  - PicoLoader Flex
+  - PicoLoader Flex ([gerbers](https://github.com/makeo/PicoLoader/blob/main/Flex/Interposer%20Flex/Kicad/Gerbers/PicoLoaderFlexRev1.4Smooth.zip))
   - 1N5819 Schottky Diode
-  - 3D Printed Mount
+  - 3D Printed Mount ([stl](https://github.com/makeo/PicoLoader/blob/main/Mount/Interposer_Mount_v1.4.stl))
   - 2x M2x5mm screws
   - Gamebit screwdriver
   - #2 Phillips screwdriver
