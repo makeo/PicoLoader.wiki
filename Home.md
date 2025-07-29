@@ -1,3 +1,3 @@
-Welcome to the PicoLoader Wiki. The place where you get information about installation and tips and tricks for easy ...
+Welcome to the PicoLoader Wiki.
 
-# Content
+If you want to install PicoLoader get started [here](Hardware-Installation).
