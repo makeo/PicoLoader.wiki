@@ -83,44 +83,40 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 # Step 6: Mounting the pico
 
-
-
-
-
-
-
-# Old Stuff
-
-<table>
-<tr>
-<td><img src="https://github.com/user-attachments/assets/d91df0ac-0597-4277-a3c5-3a423c9dc7d1" alt="pico-gbc-mount" width="250">
-<td><img src="https://github.com/user-attachments/assets/1321eb21-82bb-40cb-a553-153ec9a902d3" alt="pic-soldering" width="250">
-</tr>
-</table>
-
-# Step 5 [Soldering the RP2040 on the flex cable]
-
-> [!IMPORTANT]
-> Align the RP2040 exactly on the flex cable so that the solder pads lie precisely on top of each other.
-
-<img src="https://github.com/user-attachments/assets/316bf85f-1623-4501-a31d-44902d130576" alt="soldering_rp2040" width="250">
-
-# Step 6 [Mounting the RP2040 on the case]
+<p><b>Temporarily secure the mount to the GameCube. This will make further steps easier.</b></p>
 
 > [!NOTE]
-> Useful information that users should know, even when skimming content.
+> One screw will be left over after installation. You can place this screw at the designated spot on the mount to not loose it.
 
-> [!TIP]
-> Helpful advice for doing things better or more easily.
+<image here>
 
-> [!IMPORTANT]
-> Key information users need to know to achieve their goal.
-
-> [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
+<p><b>Use a #1 or #0 Phillips Screwdriver to screw the cable and the pico to the mount.</b></p>
 
 > [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
+> Ensure to screw into the right holes of the pico. Otherwise the cable might be damaged.
 
-[Next Page →](Prepare-rp2040-swiss)
+> [!IMPORTANT]
+> There should not be a gap between the 3 parts of the sandwich.
 
+<image here>
+
+<p><b>Flip the GameCube on its side and solder the pico to the flex.</b></p>
+
+> [!TIP]
+> You do not need to solder the 3 pads at the bottom of the pico.
+
+<image here>
+
+<p><b>Remove the mount again to solder the schottky diode to the back.</b></p>
+
+> [!IMPORTANT]
+> Ensure that the diode is orienteted correctly. The white stripe on the diode has to face the USB port.
+
+<image here>
+
+<p><b>Reattach the mount to the GameCube.</b></p>
+
+<image here>
+
+Congratulations! You are now ready to install the firmware, upload the payload and test your installation!
+[Next Step: Installing the firmware](Prepare-rp2040-swiss)
