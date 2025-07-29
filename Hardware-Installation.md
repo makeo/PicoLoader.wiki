@@ -114,6 +114,5 @@
 
 <image here>
 
-Congratulations! You are now ready to install the firmware, upload the payload and test your installation!
-
+Congratulations! You are now ready to install the firmware, upload the payload and test your installation!\
 [Next Step: Software Installation](Software-Installation)
