@@ -24,11 +24,19 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 ![Remove the shell](https://github.com/user-attachments/assets/1e3493c6-82ad-4292-8b2a-2ee30b561ed9)
 
+<p><b>Remove the front and back IO panel without detaching the cable connecting the front IO panel.</b></p>
+<image here>
 
 # Step 2: Remove the disc drive
 <p><b>Use a #2 Phillips Screwdriver to remove the 10 screws holding the disk drive assembly.</b></p>
 
 ![Remove the disc drive screws](https://github.com/user-attachments/assets/3298e82f-3737-4c89-a40a-4fa741c6ccba)
+
+<p><b>Move the fan and power assembly aside to remove another 3 screws.</b></p>
+<image here>
+
+<p><b>Use a #1 or #0 Phillips Screwdriver to remove the 4 screws holding the RF shielding for the memory card</b></p>
+<image here>
 
 <p><b>Remove the drive drive assembly.</b></p>
 
@@ -71,6 +79,9 @@ Welcome to the PicoLoader Wiki. The place where you get information about instal
 
 > [!CAUTION]
 > Ensure that no part to the cable is pinched and stop immediatly if too much force is required.
+
+
+# Step 6: Mounting the pico
 
 
 
