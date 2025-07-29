@@ -34,6 +34,9 @@ Unplug the pico from the computer and repeat step 3.
 The USB drive should reappear.
 
 # Step 6: Upload the payload
+> [!TIP]
+> You can repeat Step 5 and 6 at any time to change or update the payload.
+
 Copy the payload uf2 from step 2 to the drive.\
 If the payload was detected the LED of the pico should be on without blinking.
 
