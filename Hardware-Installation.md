@@ -116,4 +116,4 @@
 
 Congratulations! You are now ready to install the firmware, upload the payload and test your installation!
 
-[Next Step: Installing the firmware](Software-Installation)
+[Next Step: Software Installation](Software-Installation)
