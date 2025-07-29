@@ -47,3 +47,4 @@ If everything works the payload should be executed on boot.
 If you have any issue you can ask for help on our [discord server](https://discord.gg/YtA9aU3BKZ).
 
 # Step 8: Reassemble the GameCube
+Congratulations! You can now fully reassemble your GameCube again.
